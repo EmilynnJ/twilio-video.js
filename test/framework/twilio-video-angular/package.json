@@ -10,9 +10,9 @@
     "tsc": "tsc --skipLibCheck"
   },
   "dependencies": {
-    "@angular/common": "~4.0.0",
-    "@angular/compiler": "~4.0.0",
-    "@angular/core": "~4.0.0",
+    "@angular/common": "~21.2.15",
+    "@angular/compiler": "~21.2.15",
+    "@angular/core": "~21.2.15",
     "@angular/forms": "~4.0.0",
     "@angular/http": "~4.0.0",
     "@angular/platform-browser": "~4.0.0",
